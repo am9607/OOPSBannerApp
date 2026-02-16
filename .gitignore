@@ -1,0 +1,8 @@
+# Compiled class files
+*.class
+
+# Mac system files
+.DS_Store
+
+# Logs
+*.log
